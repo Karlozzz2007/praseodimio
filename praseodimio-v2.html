@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Praseodimio: de la mina al lingote</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f2eee4;--bg2:#e6e0d1;--tx:#1b1f1c;--mut:#5a5f57;--em:#c2410c;--gr:#1d7a50;--bd:#cfc7b3;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111513;--bg2:#1b211e;--tx:#ece8dc;--mut:#a3a89d;--em:#ff8a3d;--gr:#7fd19c;--bd:#2e3732;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111513;--bg2:#1b211e;--tx:#ece8dc;--mut:#a3a89d;--em:#ff8a3d;--gr:#7fd19c;--bd:#2e3732;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.62 "Source Serif 4",Georgia,serif}
+h1,h2,h3,button,summary,.k{font-family:"Space Grotesk","Helvetica Neue",Arial,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:48px 0;border-top:1px solid var(--bd)}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.1;margin:0 0 8px}
+.sub{color:var(--mut);margin:0 0 22px;max-width:62ch}
+.hero{display:grid;gap:24px;align-items:center;padding:34px 0 40px}
+@media(min-width:780px){.hero{grid-template-columns:1.1fr 1fr}}
+.tag{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--em);margin:0 0 8px}
+h1{font-size:clamp(3rem,12vw,6.4rem);line-height:.92;margin:0 0 16px;letter-spacing:-.035em}
+.lede{font-size:1.2rem;max-width:36ch;margin:0 0 18px}
+.nav{display:flex;flex-wrap:wrap;gap:8px}
+.nav a,button{font-size:.95rem;color:var(--tx);background:transparent;border:1.5px solid var(--bd);border-radius:8px;padding:7px 14px;text-decoration:none;cursor:pointer}
+.nav a:hover,button:hover{border-color:var(--em)}
+button[aria-selected="true"],button.on{background:var(--em);border-color:var(--em);color:var(--bg)}
+:focus-visible{outline:3px solid var(--gr);outline-offset:2px}
+figure{margin:0}figcaption{font-size:.85rem;color:var(--mut);margin-top:6px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:18px;margin:0}
+.facts div{border-left:3px solid var(--gr);padding-left:10px}
+.facts dt{font-size:.85rem;color:var(--mut)}.facts dd{margin:0;font:700 1.6rem "Space Grotesk",sans-serif}
+.note{font-size:.88rem;color:var(--mut);max-width:80ch}
+.card{background:var(--bg2);border-radius:14px;padding:20px}
+.sim{display:grid;gap:18px}
+@media(min-width:780px){.sim{grid-template-columns:1fr 1fr;align-items:center}}
+#t{width:100%;accent-color:var(--em)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#temp{font:700 1.3rem "Space Grotesk",sans-serif}
+#phase{color:var(--em)}
+.say{display:flex;gap:12px;align-items:center;margin-top:12px}
+.say p{margin:0;background:var(--bg);border-radius:12px 12px 12px 2px;padding:10px 14px}
+#bubs{display:none}#bubs.on{display:block}
+#bubs circle{fill:var(--em);opacity:0;animation:rise 1.2s linear infinite}
+@keyframes rise{from{transform:translateY(0);opacity:.9}to{transform:translateY(-70px);opacity:0}}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.warn{border-left:4px solid var(--em);padding:4px 14px;margin-top:16px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.grid h3{margin:0 0 6px;font-size:1.1rem}.grid p{margin:0;font-size:.97rem}
+details{border-top:1px solid var(--bd);padding:12px 0}
+summary{cursor:pointer;font-weight:700;font-size:1.05rem}
+details p{margin:8px 0 0;max-width:70ch}
+.refs{list-style:none;padding:0;margin:0}
+.refs li{padding-left:2em;text-indent:-2em;margin-bottom:10px;font-size:.92rem;overflow-wrap:anywhere}
+footer{padding:26px 0 44px;color:var(--mut);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){#bubs circle{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="w">
+<header class="hero">
+  <div>
+    <p class="tag">Elemento 59 · Pr</p>
+    <h1>Praseodimio</h1>
+    <p class="lede">De la mina al lingote: cómo se obtiene, quién lo usa, cómo se derrite y qué reglas lo rodean en Ecuador.</p>
+    <nav class="nav"><a href="#fusion">Derretirlo</a><a href="#obtencion">Obtención</a><a href="#usos">Quién lo usa</a><a href="#normativa">Normativa</a><a href="#referencias">Referencias</a></nav>
+  </div>
+  <figure>
+    <svg viewBox="0 0 360 280" role="img" aria-label="Ilustración de un lingote verde de praseodimio con cristales de mineral al lado">
+      <circle cx="180" cy="140" r="125" fill="var(--gr)" opacity=".13"/>
+      <polygon points="60,118 250,96 305,138 120,164" fill="#a7d4b3"/>
+      <polygon points="60,118 120,164 120,238 60,190" fill="#5a9b76"/>
+      <polygon points="120,164 305,138 305,212 120,238" fill="#3f7a5a"/>
+      <ellipse cx="150" cy="118" rx="16" ry="5" fill="#cfe6a0" opacity=".8"/>
+      <ellipse cx="240" cy="122" rx="10" ry="3" fill="#cfe6a0" opacity=".7"/>
+      <text x="196" y="204" font-family="Arial,sans-serif" font-size="44" font-weight="800" fill="#e9f5ec">Pr</text>
+      <polygon points="296,246 314,218 332,246 314,268" fill="#c98a3b"/>
+      <polygon points="268,252 280,232 294,252 280,266" fill="#a76f2a"/>
+      <polygon points="330,258 340,244 350,258 340,270" fill="#dba85a"/>
+    </svg>
+    <figcaption>Ilustración: lingote de praseodimio con su capa de óxido verde (Isoflex, s. f.) y cristales de mineral.</figcaption>
+  </figure>
+</header>
+
+<section style="border-top:0;padding-top:0">
+  <dl class="facts">
+    <div><dt>Número atómico</dt><dd>59</dd></div>
+    <div><dt>Masa atómica</dt><dd>140,91 u</dd></div>
+    <div><dt>Fusión</dt><dd>931 °C</dd></div>
+    <div><dt>Ebullición</dt><dd>3520 °C</dd></div>
+    <div><dt>Densidad</dt><dd>6,77 g/cm³</dd></div>
+    <div><dt>Corteza</dt><dd>≈9,1 ppm</dd></div>
+  </dl>
+  <p class="note">Masa atómica, fusión y ebullición: Royal Society of Chemistry [RSC] (s. f.). Densidad: Isoflex (s. f.). Abundancia: Colaboradores de Wikipedia (s. f.); otras fuentes citan entre 8,7 y 9,2 ppm. La ebullición varía entre fuentes (por ejemplo, 3130 °C en Los Alamos National Laboratory [LANL], s. f.).</p>
+</section>
+
+<section id="fusion">
+  <h2>Derrítelo tú</h2>
+  <p class="sub">Sube la temperatura y mira cómo cambia el metal dentro del crisol.</p>
+  <div class="card sim">
+    <svg viewBox="0 0 320 220" role="img" aria-label="Crisol con praseodimio que se funde al subir la temperatura">
+      <ellipse id="glow" cx="160" cy="150" rx="140" ry="70" fill="var(--em)" opacity="0"/>
+      <rect id="ing" x="110" y="126" width="100" height="60" rx="4" fill="#5b8f73"/>
+      <rect id="pool" x="96" y="186" width="128" height="0" rx="3" fill="#ff7a1a"/>
+      <path d="M70 110L250 110L230 190L90 190Z" fill="none" stroke="var(--tx)" stroke-width="5" stroke-linejoin="round"/>
+      <g id="bubs"><circle cx="120" cy="150" r="4"/><circle cx="145" cy="160" r="5" style="animation-delay:.3s"/><circle cx="170" cy="148" r="4" style="animation-delay:.6s"/><circle cx="195" cy="158" r="5" style="animation-delay:.9s"/><circle cx="215" cy="150" r="3" style="animation-delay:.15s"/></g>
+    </svg>
+    <div>
+      <p id="temp" aria-live="polite"></p>
+      <h3 id="phase" style="margin:0">Sólido</h3>
+      <input id="t" type="range" min="25" max="3600" value="25" aria-label="Temperatura en grados Celsius">
+      <div class="row"><button id="play" type="button">Calentar</button><button data-t="25" type="button">Ambiente</button><button data-t="965" type="button">Fundiéndose</button><button data-t="2000" type="button">Líquido</button><button data-t="3520" type="button">Hirviendo</button></div>
+      <div class="say">
+        <svg viewBox="0 0 160 180" width="64" aria-hidden="true"><ellipse cx="80" cy="108" rx="54" ry="58" fill="#5cb97a" stroke="#1e7a4f" stroke-width="4"/><path d="M58 54V40a22 22 0 0 1 44 0v14" fill="none" stroke="#c0504d" stroke-width="10"/><path d="M30 90h100" stroke="#12281d" stroke-width="5"/><circle cx="60" cy="90" r="19" fill="#e8d44d" stroke="#12281d" stroke-width="3"/><circle cx="100" cy="90" r="19" fill="#e8d44d" stroke="#12281d" stroke-width="3"/><circle cx="62" cy="91" r="6" fill="#12281d"/><circle cx="102" cy="91" r="6" fill="#12281d"/><path d="M66 124q14 14 28 0" fill="none" stroke="#12281d" stroke-width="4" stroke-linecap="round"/></svg>
+        <p id="say" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+  <p class="note" style="margin-top:10px">Simulación simplificada: los colores y tamaños son ilustrativos, y la fusión se reparte entre 931 y 1000 °C solo para poder verla.</p>
+</section>
+
+<section id="obtencion">
+  <h2>De la mina al metal</h2>
+  <p class="sub">El praseodimio no se encuentra solo: sale de minerales que contienen varias tierras raras. Elige una etapa.</p>
+  <div class="steps" id="steps" role="tablist"></div>
+  <div class="card" id="panel" role="tabpanel" aria-live="polite"></div>
+  <p class="warn">Torio y uranio acompañan a muchos de estos minerales, por lo que el procesamiento implica riesgos para la salud y el ambiente (McNulty et al., 2022).</p>
+</section>
+
+<section id="usos">
+  <h2>Quién lo usa</h2>
+  <p class="sub">Tipos de empresas que lo necesitan.</p>
+  <div class="grid">
+    <div class="card"><h3>Fabricantes de imanes y motores</h3><p>Usan praseodimio con neodimio en aleaciones para imanes permanentes (RSC, s. f.). Los imanes de neodimio-hierro-boro, los más fuertes que se conocen, se emplean donde importan el espacio y el peso, como en generadores eólicos (Van Gosen et al., 2017).</p></div>
+    <div class="card"><h3>Vidrio, esmaltes y cerámica</h3><p>Sus sales colorean vidrios y esmaltes y dan un amarillo intenso en el vidrio (LANL, s. f.). El vidrio de didimio absorbe la línea amarilla del sodio (Gray, s. f.).</p></div>
+    <div class="card"><h3>Equipos de protección</h3><p>Gafas de didimio para soldadores y sopladores de vidrio (Compound Interest, 2019).</p></div>
+    <div class="card"><h3>Aeroespacial y metalurgia</h3><p>Aleaciones de magnesio con praseodimio para motores de avión (Compound Interest, 2019).</p></div>
+    <div class="card"><h3>Telecomunicaciones</h3><p>Fibras ópticas de vidrio fluorado con praseodimio que amplifican la señal (Compound Interest, 2019).</p></div>
+  </div>
+</section>
+
+<section id="normativa">
+  <h2>Normativa en Ecuador</h2>
+  <p class="sub">No encontré producción de tierras raras en Ecuador. Este es el marco que aplicaría a la minería y a los minerales radiactivos. Hubo varios cambios en 2026: revisa siempre el texto oficial vigente.</p>
+  <details open><summary>1. Los recursos son del Estado</summary><p>La Constitución declara los recursos naturales no renovables y los productos del subsuelo propiedad inalienable, imprescriptible e inembargable del Estado (art. 408) y los considera sector estratégico (arts. 313 y 317) (Asamblea Nacional Constituyente, 2008).</p></details>
+  <details><summary>2. Ley de Minería y ARCOM</summary><p>Las concesiones mineras se otorgan por acto administrativo y la Agencia de Regulación y Control Minero (ARCOM) ejerce sus atribuciones por delegación del ministerio sectorial (Agencia de Regulación y Control Minero, 2026). El Reglamento General cambió con el Decreto Ejecutivo 273 del 31 de diciembre de 2025, que permite ceder porcentajes de una concesión y modifica regalías (Mundo Minero, 2026).</p></details>
+  <details><summary>3. Permiso ambiental</summary><p>El Código Orgánico del Ambiente exige regularización ambiental para autorizar proyectos y actividades (Asamblea Nacional del Ecuador, 2017). La autoridad hoy es el Ministerio de Ambiente y Energía, que resultó de fusionar el Ministerio de Ambiente con el de Energía y Minas (Ministerio de Ambiente y Energía, 2026a).</p></details>
+  <details><summary>4. Seguridad radiológica</summary><p>Como el torio puede acompañar a la monacita, aplica el Reglamento de Seguridad Radiológica de 1979, bajo la Ley de la Comisión Ecuatoriana de Energía Atómica, que controla las actividades con minerales radiactivos (Ministerio de Electricidad y Energía Renovable, 2016). Hoy el Ministerio de Ambiente y Energía realiza las inspecciones de seguridad radiológica (Ministerio de Ambiente y Energía, 2026b).</p></details>
+</section>
+
+<section id="referencias">
+  <h2>Referencias</h2>
+  <p class="sub">Formato APA, séptima edición.</p>
+  <ul class="refs">
+    <li>Agencia de Regulación y Control Minero. (2026). <i>Ley de Minería</i> [Texto con reformas]. <a href="https://controlminero.gob.ec/wp-content/uploads/downloads/2026/03/2_ley_de_mineria.pdf">https://controlminero.gob.ec/wp-content/uploads/downloads/2026/03/2_ley_de_mineria.pdf</a></li>
+    <li>Asamblea Nacional Constituyente. (2008). <i>Constitución de la República del Ecuador</i> (Registro Oficial 449, 20 de octubre de 2008).</li>
+    <li>Asamblea Nacional del Ecuador. (2017). <i>Código Orgánico del Ambiente</i> (Registro Oficial Suplemento 983, 12 de abril de 2017).</li>
+    <li>Colaboradores de Wikipedia. (s. f.). Praseodymium. En <i>Wikipedia</i>. Recuperado el 28 de octubre de 2026, de <a href="https://en.wikipedia.org/wiki/Praseodymium">https://en.wikipedia.org/wiki/Praseodymium</a></li>
+    <li>Compound Interest. (2019, 16 de agosto). <i>IYPT 2019 element 059: Praseodymium</i>. <a href="https://www.compoundchem.com/2019/08/16/iypt059-praseodymium/">https://www.compoundchem.com/2019/08/16/iypt059-praseodymium/</a></li>
+    <li>Encyclopaedia Britannica. (s. f.). Rare-earth element: Processing ores. En <i>Encyclopaedia Britannica</i>. Recuperado el 1 de diciembre de 2026, de <a href="https://www.britannica.com/science/rare-earth-element/Processing-ores">https://www.britannica.com/science/rare-earth-element/Processing-ores</a></li>
+    <li>Gray, T. (s. f.). <i>Praseodymium</i>. Photographic Periodic Table of the Elements. <a href="https://theodoregray.com/PeriodicTable/Elements/059/">https://theodoregray.com/PeriodicTable/Elements/059/</a></li>
+    <li>Isoflex. (s. f.). <i>Praseodymium (Pr)</i>. <a href="https://isoflex.com/praseodymium-pr">https://isoflex.com/praseodymium-pr</a></li>
+    <li>Los Alamos National Laboratory. (s. f.). <i>Praseodymium</i>. Periodic Table of Elements. Recuperado el 28 de octubre de 2026, de <a href="https://periodic.lanl.gov/59.shtml">https://periodic.lanl.gov/59.shtml</a></li>
+    <li>McNulty, T., Hazen, N., y Park, S. (2022). Processing the ores of rare-earth elements. <i>MRS Bulletin, 47</i>(3). <a href="https://doi.org/10.1557/s43577-022-00288-4">https://doi.org/10.1557/s43577-022-00288-4</a></li>
+    <li>Ministerio de Ambiente y Energía. (2026a). <i>Acuerdo Nro. MAE-VM-2026-0001-AM</i>. <a href="https://www.primicias.ec/uploads/files/2026/08/14/mae-vm-2026-0001-am.pdf">https://www.primicias.ec/uploads/files/2026/08/14/mae-vm-2026-0001-am.pdf</a></li>
+    <li>Ministerio de Ambiente y Energía. (2026b). <i>Inspección de seguridad radiológica</i> [Trámite MAE-021-01-01]. <a href="https://www.gob.ec/sites/default/files/sign/procedure-MAE-021-01-01-20260606181818-19997601-signed.pdf">https://www.gob.ec/sites/default/files/sign/procedure-MAE-021-01-01-20260606181818-19997601-signed.pdf</a></li>
+    <li>Ministerio de Electricidad y Energía Renovable. (2016). <i>Acuerdo 283: Norma técnica para la gestión segura de los desechos radiactivos y fuentes radiactivas selladas en desuso</i> (Registro Oficial Suplemento 880, 12 de noviembre de 2016). <a href="https://derechoecuador.com/registro-oficial-no-880-sabado-12-de-noviembre-de-2016-suplemento/">https://derechoecuador.com/registro-oficial-no-880-sabado-12-de-noviembre-de-2016-suplemento/</a></li>
+    <li>Mundo Minero. (2026). <i>Minería en Ecuador: nuevas reglas para 2026</i>. <a href="https://mundominero.com.ec/mineria-en-ecuador-nuevas-reglas-2026/">https://mundominero.com.ec/mineria-en-ecuador-nuevas-reglas-2026/</a></li>
+    <li>Royal Society of Chemistry. (s. f.). <i>Praseodymium</i>. Periodic Table. Recuperado el 28 de octubre de 2026, de <a href="https://periodic-table.rsc.org/element/59/praseodymium/">https://periodic-table.rsc.org/element/59/praseodymium/</a></li>
+    <li>Van Gosen, B. S., Verplanck, P. L., Seal, R. R., II, Long, K. R., y Gambogi, J. (2017). Rare-earth elements. En K. J. Schulz, J. H. DeYoung Jr., R. R. Seal II y D. C. Bradley (Eds.), <i>Critical mineral resources of the United States—Economic and environmental geology and prospects for future supply</i> (Professional Paper 1802, cap. O). U.S. Geological Survey. <a href="https://www.usgs.gov/publications/rare-earth-elements">https://www.usgs.gov/publications/rare-earth-elements</a></li>
+  </ul>
+</section>
+<footer>Datos contrastados con las fuentes citadas el 1 de diciembre de 2026. Página informativa; no constituye asesoría legal.</footer>
+</div>
+
+<script>
+const $=s=>document.querySelector(s),sl=$('#t'),E={i:$('#ing'),p:$('#pool'),g:$('#glow'),b:$('#bubs')};
+function upd(){
+  const T=+sl.value,m=Math.min(Math.max((T-931)/70,0),1),t=Math.min(T/931,1),k=Math.min(Math.max((T-931)/2589,0),1);
+  const hs=60*(1-m),hp=T>=931?6+30*m:0;
+  E.i.setAttribute('height',hs);E.i.setAttribute('y',186-hs);
+  E.i.setAttribute('fill',`hsl(${150-135*t},${18+60*t}%,${52-8*t}%)`);
+  E.p.setAttribute('height',hp);E.p.setAttribute('y',186-hp);
+  E.p.setAttribute('fill',`hsl(${18+40*k},95%,${50+22*k}%)`);
+  E.g.setAttribute('opacity',Math.min(T/1500,1)*.75);
+  E.b.classList.toggle('on',T>=3520);
+  $('#temp').textContent=`${T} °C · ${Math.round(T+273.15)} K · ${Math.round(T*1.8+32)} °F`;
+  let p,s;
+  if(T<931){p='Sólido';s=T<795?'Sigo duro y compacto. Aún falta mucho para derretirme.':'Ya brillo al rojo. Hacia los 800 °C cambio de estructura cristalina (Colaboradores de Wikipedia, s. f.).'}
+  else if(T<1000){p='Fundiéndose';s='A 931 °C empiezo a pasar a líquido (RSC, s. f.). Aquí el proceso se reparte hasta 1000 °C para que se vea.'}
+  else if(T<3520){p='Líquido';s='Ya soy metal fundido. Si sigue subiendo la temperatura, mi color se aclara.'}
+  else{p='Hirviendo';s='A 3520 °C paso a vapor (RSC, s. f.), aunque otras fuentes dan valores distintos.'}
+  $('#phase').textContent=p;$('#say').textContent=s;
+}
+sl.oninput=upd;
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{sl.value=b.dataset.t;upd()});
+let iv=0;const pb=$('#play');
+pb.onclick=()=>{
+  if(iv){clearInterval(iv);iv=0;pb.textContent='Calentar';return}
+  if(+sl.value>=3600)sl.value=25;
+  pb.textContent='Pausar';
+  iv=setInterval(()=>{sl.value=Math.min(+sl.value+25,3600);upd();if(+sl.value>=3600){clearInterval(iv);iv=0;pb.textContent='Calentar'}},40);
+};
+upd();
+
+const ST=[
+["1. Minería","Se extraen minerales como la monacita (un fosfato) y la bastnasita (un fluorocarbonato) (McNulty et al., 2022)."],
+["2. Concentrado","El mineral se muele hasta polvo y se separa de la roca con métodos físicos: separación magnética o electrostática y flotación (Encyclopaedia Britannica, s. f.)."],
+["3. Ataque con ácido","La monacita se trata con ácido sulfúrico concentrado entre 150 y 200 °C, y las tierras raras y el torio pasan a la solución. Separar el torio es complicado (Encyclopaedia Britannica, s. f.)."],
+["4. Separación","Las tierras raras se parecen tanto que se separan por extracción con solventes y, para purezas muy altas, por intercambio iónico (Encyclopaedia Britannica, s. f.)."],
+["5. Óxido","Se precipita como oxalato y se calienta en aire a 800–1000 °C para obtener el óxido (Encyclopaedia Britannica, s. f.)."],
+["6. Metal","Para obtener el metal se reduce un compuesto anhidro; por ejemplo, el cloruro con calcio (RSC, s. f.). Después se funde en lingotes."]];
+ST.forEach(([n,tx],i)=>{
+  const b=document.createElement('button');b.type='button';b.textContent=n;b.setAttribute('role','tab');
+  b.onclick=()=>{document.querySelectorAll('#steps button').forEach(x=>x.setAttribute('aria-selected',x===b));$('#panel').innerHTML=`<h3 style="margin:0 0 6px">${n}</h3><p style="margin:0">${tx}</p>`};
+  $('#steps').appendChild(b);
+});
+$('#steps button').click();
+</script>
+</body>
+</html>
